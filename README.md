@@ -118,9 +118,15 @@ SLIIT CODE – Centre for Open and Distance Education
 
 ## 📈 GitHub Activity
 
+## 📈 GitHub Activity
+
 <div align="center">
 
-<img width="80%" src="https://streak-stats.demolab.com?user=DiLiixz&background=0B1220&border=0B1220&stroke=38BDF8&ring=38BDF8&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=94A3B8" alt="GitHub Streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiLiixz/DiLiixz/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiLiixz/DiLiixz/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/DiLiixz/DiLiixz/output/github-contribution-grid-snake-dark.svg" width="95%" />
+</picture>
 
 </div>
 
