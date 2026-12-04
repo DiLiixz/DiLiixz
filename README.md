@@ -115,9 +115,6 @@ SLIIT CODE – Centre for Open and Distance Education
 
 ---
 
-
-## 📈 GitHub Activity
-
 ## 📈 GitHub Activity
 
 <div align="center">
@@ -129,6 +126,7 @@ SLIIT CODE – Centre for Open and Distance Education
 </picture>
 
 </div>
+
 
 
 ---
