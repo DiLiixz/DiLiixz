@@ -120,8 +120,7 @@ SLIIT CODE – Centre for Open and Distance Education
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=DiLiixz&show_icons=true&bg_color=0B1220&title_color=38BDF8&text_color=E2E8F0&icon_color=8B5CF6&hide_border=true" alt="GitHub Stats"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiLiixz&layout=compact&bg_color=0B1220&title_color=38BDF8&text_color=E2E8F0&hide_border=true" alt="Top Languages"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=DiLiixz&background=0B1220&border=0B1220&stroke=38BDF8&ring=38BDF8&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=94A3B8" alt="GitHub Streak"/>
 
 </div>
 
